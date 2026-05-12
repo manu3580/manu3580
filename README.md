@@ -4,14 +4,14 @@
 </div>
 # Hi there! I'm Manu Sagar 👋
 
-I am a results-driven **Full-Stack Developer** and **Machine Learning enthusiast**. I specialize in building scalable web applications and AI-powered solutions, currently pursuing my Bachelor of Engineering at the **SDM Institute of Technology**.
+I am a results-driven **Java Full-Stack Developer**. I specialize in building scalable web applications and AI-powered solutions, currently pursuing my Bachelor of Engineering at the **SDM Institute of Technology**.
 
 ---
 
 ### 🚀 About Me
 * 🎓 **Education:** Pursuing B.E. at SDM Institute of Technology, Ujire (Aug 2022 – Present).
 * 💡 **Passion:** Leveraging emerging technologies to deliver impactful, production-ready software in collaborative, agile environments.
-* 🛠️ **Focus:** Proficient in the **MERN stack**, Python, and data-driven problem-solving.
+* 🛠️ **Focus:** Proficient in the **Java Full stack**, and data-driven problem-solving.
 
 ---
 
@@ -19,7 +19,7 @@ I am a results-driven **Full-Stack Developer** and **Machine Learning enthusiast
 
 | Category | Skills |
 | :--- | :--- |
-| **Languages** | Python, JavaScript (ES6+), C, HTML5, CSS3 |
+| **Languages** | Java,JavaScript, C, HTML5, CSS3 |
 | **Frameworks** | React.js, Spring Boot, Spring Security |
 | **Databases** | MongoDB, SQL |
 | **Tools** | Git, GitHub, VS Code |
