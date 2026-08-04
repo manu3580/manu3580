@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="photo.jpg" alt="Manu Sagar" width="200" style="border-radius: 50%;">
+  <img src="photo.jpeg" alt="Manu Sagar" width="200" style="border-radius: 50%;">
   <h1>Manu Sagar</h1>
 </div>
 # Hi there! I'm Manu Sagar 👋
